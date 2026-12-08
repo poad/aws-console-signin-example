@@ -20,15 +20,15 @@
     "lint": "oxfmt --check . && oxlint"
   },
   "dependencies": {
-    "@aws-sdk/client-cognito-identity": "^3.1180.0",
-    "@aws-sdk/client-cognito-identity-provider": "^3.1180.0",
-    "@aws-sdk/client-sts": "^3.1180.0",
-    "jose": "^6.2.18"
+    "@aws-sdk/client-cognito-identity": "^3.1182.0",
+    "@aws-sdk/client-cognito-identity-provider": "^3.1182.0",
+    "@aws-sdk/client-sts": "^3.1181.0",
+    "jose": "^6.2.19"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   },
