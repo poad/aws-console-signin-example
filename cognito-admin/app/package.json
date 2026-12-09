@@ -16,9 +16,9 @@
   },
   "dependencies": {
     "@aws-amplify/ui-react": "^6.15.7",
-    "@aws-sdk/client-cognito-identity-provider": "^3.1182.0",
-    "@aws-sdk/client-iam": "^3.1181.0",
-    "@aws-sdk/client-sts": "^3.1181.0",
+    "@aws-sdk/client-cognito-identity-provider": "^3.1183.0",
+    "@aws-sdk/client-iam": "^3.1183.0",
+    "@aws-sdk/client-sts": "^3.1183.0",
     "@emotion/cache": "^11.14.0",
     "@emotion/react": "^11.14.0",
     "@emotion/server": "^11.11.0",
@@ -42,7 +42,7 @@
     "next-transpile-modules": "^10.0.1",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
-    "stylelint": "^18.1.0",
+    "stylelint": "^18.2.0",
     "stylelint-config-standard-scss": "^18.0.0",
     "typescript": "^7.0.2"
   }
